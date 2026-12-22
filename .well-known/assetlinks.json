@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hybridpb.app",
+      "sha256_cert_fingerprints": [
+        "C0:29:45:6A:DC:D5:F7:33:0F:D4:30:F4:A6:26:E1:D9:3A:A2:C7:62:DA:B3:EA:9F:AE:55:C6:5D:EC:7F:35:71",
+        "AE:48:B4:82:97:89:25:26:02:21:B7:7C:22:4D:D0:C7:11:5D:FD:F5:6C:08:AB:37:69:63:FC:AB:49:A9:AE:CF",
+        "87:B9:0A:AD:D2:87:AE:7B:DD:E3:18:54:9F:40:9C:1A:19:DB:D3:4A:3A:B8:F0:0B:94:D4:02:51:D1:AE:90:90"
+      ]
+    }
+  }
+]
